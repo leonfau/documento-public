@@ -10,7 +10,7 @@ Deutschland
 ## Kontakt
 
 E-Mail: leon.fausten@posteo.de  
-Telefon: [Telefonnummer]
+Telefon: +49 175 6418642
 
 ## Verantwortlich für den Inhalt
 
@@ -28,4 +28,4 @@ Pellwormstraße 12
 Germany
 
 Email: leon.fausten@posteo.de  
-Phone: [phone number]
+Phone: +49 175 6418642

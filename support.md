@@ -11,6 +11,9 @@ Einen eigenen Nextcloud-Server (oder ein Konto bei einem Nextcloud-Anbieter). Do
 **Die Anmeldung klappt nicht.**  
 Prüfe, ob die Serveradresse stimmt und der Server per HTTPS erreichbar ist. Die Anmeldung läuft über den offiziellen Nextcloud-Login im Browser.
 
+**Was kostet Dokumento?**  
+Du kannst 28 Tage lang alle Funktionen kostenlos testen. Danach kaufst du die Vollversion einmalig, ohne Abo. Sie gilt für iPhone, iPad und Mac, auch mit der Familienfreigabe. Ohne Kauf kannst du deine Dokumente weiter ansehen, suchen und teilen. Einen früheren Kauf holst du in den Einstellungen unter „Vollversion“ mit „Käufe wiederherstellen“ zurück.
+
 **Wo liegen meine Dokumente?**  
 Nur auf deinem Nextcloud-Server, in der Ablage, die du in den Einstellungen wählst. Du kannst sie jederzeit auch ohne Dokumento im Browser oder in der Nextcloud-App öffnen.
 
@@ -30,6 +33,9 @@ Your own Nextcloud server (or an account with a Nextcloud provider). Documento s
 
 **Login doesn't work.**  
 Check that the server address is correct and the server is reachable over HTTPS. You log in through the official Nextcloud login in the browser.
+
+**What does Documento cost?**  
+You can try every feature free for 28 days. After that you buy the full version once, with no subscription. It works on iPhone, iPad and Mac, including with Family Sharing. Without a purchase you can still view, search and share your documents. To get an earlier purchase back, open "Full Version" in the settings and choose "Restore Purchases".
 
 **Where are my documents?**  
 Only on your Nextcloud server, in the folder you choose in the settings. You can always open them without Documento, in the browser or the Nextcloud app.

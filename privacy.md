@@ -1,4 +1,4 @@
-# Privacy Policy for the App “Dokumento”
+# Privacy Policy for the App “Documento”
 
 Last updated: 16 December 2026
 
@@ -12,13 +12,13 @@ Email: leon.fausten@posteo.de
 
 ## 2. In short
 
-Dokumento is an app for your documents on your own Nextcloud server. It only talks to the server you enter. The developer runs no server of their own, receives none of your documents, credentials or usage data, and cannot see them. There is no account with the developer, no advertising, no tracking and no analytics.
+Documento is an app for your documents on your own Nextcloud server. It only talks to the server you enter. The developer runs no server of their own, receives none of your documents, credentials or usage data, and cannot see them. There is no account with the developer, no advertising, no tracking and no analytics.
 
 ## 3. What data the app processes
 
 ### 3.1 Documents and the details you enter
 
-Dokumento uploads documents you scan, import or share to your Nextcloud server and reads the documents stored there. For each document the app stores the details you enter (for example title, sender, date, amount, due date, tags, people, contracts and assignments) as a small companion file next to the document on your server. People, contracts, vehicles, employers and homes you create are also stored only there.
+Documento uploads documents you scan, import or share to your Nextcloud server and reads the documents stored there. For each document the app stores the details you enter (for example title, sender, date, amount, due date, tags, people, contracts and assignments) as a small companion file next to the document on your server. People, contracts, vehicles, employers and homes you create are also stored only there.
 
 When you delete a document in the app, it is moved to your Nextcloud trash.
 
@@ -38,9 +38,9 @@ To stay fast and work offline, the app stores on your device a search index with
 
 You log in through the official Nextcloud login in the browser, so the app never sees your password. It gets an app password from the server and stores it, together with the server address and your user name, in the device keychain. To remove this data, log out or delete the app. You can also revoke the app password at any time in your Nextcloud security settings.
 
-### 3.6 Sharing to Dokumento
+### 3.6 Sharing to Documento
 
-When you share files “to Dokumento” from another app, the share extension reads your login from the keychain and uploads the files to your Nextcloud server. The files are kept on the device only briefly for this.
+When you share files “to Documento” from another app, the share extension reads your login from the keychain and uploads the files to your Nextcloud server. The files are kept on the device only briefly for this.
 
 ### 3.7 Watched folder (Mac)
 

@@ -1,7 +1,7 @@
 # Support
 
 Fragen, Probleme oder Ideen zu Dokumento? Schreib mir: leon.fausten@posteo.de  
-Questions, problems or ideas about Dokumento? Email me: leon.fausten@posteo.de
+Questions, problems or ideas about Documento? Email me: leon.fausten@posteo.de
 
 ## Häufige Fragen
 
@@ -25,20 +25,20 @@ Die Mac-App kann einen Ordner (z. B. „Downloads“) beobachten und neue PDFs u
 
 ## FAQ
 
-**What do I need for Dokumento?**  
-Your own Nextcloud server (or an account with a Nextcloud provider). Dokumento stores your documents there as regular files, with a small companion file for the details you enter. No extra Nextcloud apps are needed.
+**What do I need for Documento?**  
+Your own Nextcloud server (or an account with a Nextcloud provider). Documento stores your documents there as regular files, with a small companion file for the details you enter. No extra Nextcloud apps are needed.
 
 **Login doesn't work.**  
 Check that the server address is correct and the server is reachable over HTTPS. You log in through the official Nextcloud login in the browser.
 
 **Where are my documents?**  
-Only on your Nextcloud server, in the folder you choose in the settings. You can always open them without Dokumento, in the browser or the Nextcloud app.
+Only on your Nextcloud server, in the folder you choose in the settings. You can always open them without Documento, in the browser or the Nextcloud app.
 
 **I deleted a document. Is it gone?**  
 No. Deleted documents go to your Nextcloud trash and can be restored there.
 
 **Recognising sender, date and amount**  
-Dokumento recognises text and details on your device. If something is wrong, correct it in the document; text you select in a PDF can be put straight into a field.
+Documento recognises text and details on your device. If something is wrong, correct it in the document; text you select in a PDF can be put straight into a field.
 
 **Watched folder on the Mac**  
 The Mac app can watch a folder (for example "Downloads") and upload new PDFs and images to your archive. The originals then go to the Mac's trash. This only runs while the app is open.
